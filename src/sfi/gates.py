@@ -15,7 +15,7 @@ from .fairness import lipschitz_l1
 
 
 def conformal_threshold(errors: Sequence[float], delta: float) -> float:
-    """SFI-X margin (Eq. 20): the ceil((1 - delta)(n + 1))-th smallest calibration error E = D_hat - D_ref."""
+    """SFI-X margin (Eq. 19): the ceil((1 - delta)(n + 1))-th smallest calibration error E = D_hat - D_ref."""
     errs = np.asarray(errors, dtype=float)
     n = len(errs)
     if n == 0 or delta <= 0:
@@ -27,12 +27,12 @@ def conformal_threshold(errors: Sequence[float], delta: float) -> float:
 
 
 def envelope_radius(sigma: float, n_edges: int, delta: float) -> float:
-    """b_t(delta) = sigma * sqrt(2 log(2 M_t / delta)) for M_t feasible edges with sub-Gaussian scale sigma (Eq. 15)."""
+    """b_t(delta) = sigma * sqrt(2 log(2 M_t / delta)) for M_t feasible edges with sub-Gaussian scale sigma (Eq. 14)."""
     return sigma * math.sqrt(2 * math.log(2 * n_edges / delta))
 
 
 def lambda_t(zs: np.ndarray, ng: np.ndarray, gidx: np.ndarray, n_groups: int) -> float:
-    """Lambda_t = sum_k n_k / (N_k + n_k) over groups present after the window (Eq. 16; capacity-free upper bound)."""
+    """Lambda_t = sum_k n_k / (N_k + n_k) over groups present after the window (Eq. 15; capacity-free upper bound)."""
     cnt = np.bincount(gidx, minlength=n_groups).astype(float)
     present = (ng + cnt) > 0
     return float(np.sum(cnt[present] / (ng[present] + cnt[present])))
@@ -50,9 +50,9 @@ def state_lower_bound(zs: np.ndarray, ng: np.ndarray, gidx: np.ndarray, R_hat: n
 
 def sfic_radius(zs: np.ndarray, ng: np.ndarray, gidx: np.ndarray, R_hat: np.ndarray, sigma: float, n_groups: int,
                 delta: float, metric: str = "gini", b: float | None = None) -> float:
-    """Uniform radius rho_t = L_t Lambda_t b_t of Eq. (17); SFI-C accepts iff D_hat >= 2 rho_t (Theorem 1).
+    """Uniform radius rho_t = L_t Lambda_t b_t of Eq. (16); SFI-C accepts iff D_hat >= 2 rho_t (Theorem 1).
 
-    `b` overrides the Gaussian envelope (used by the edge-calibrated variant of supplement Sec. 4).
+    `b` overrides the Gaussian envelope (used by the edge-calibrated variant, extended-version App. C.5).
     """
     if b is None:
         b = envelope_radius(sigma, R_hat.size, delta)
@@ -65,7 +65,7 @@ def sfic_radius(zs: np.ndarray, ng: np.ndarray, gidx: np.ndarray, R_hat: np.ndar
 
 
 def sfih_margin(sigma: float, delta: float, s_base: float, c: float = 1.0) -> float:
-    """SFI-H heuristic margin of Eq. (14): c sigma sqrt(2 log(1/delta)) |S_t(x^B)|; carries no certificate."""
+    """SFI-H heuristic margin c sigma sqrt(2 log(1/delta)) |S_t(x^B)| (extended-version App. C.8); no certificate."""
     return c * sigma * math.sqrt(2 * math.log(1 / delta)) * abs(s_base)
 
 

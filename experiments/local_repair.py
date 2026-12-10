@@ -1,4 +1,4 @@
-"""Local repairs do not repair the final decision: 50-seed Children ablation (supplement Fig. 1b, c).
+"""Local repairs do not repair the final decision: 50-seed Children ablation (extended-version Table 8 and Fig. 7).
 
 Baseline, GIFF, the action-level LCB (kappa = .1, eta0 = .1), and soft gating (r0 = 1/sqrt(3)) run full trajectories on
 the same noisy table; the repairs are re-implemented from the original lcb_soft_gating code on the aliasing-fixed

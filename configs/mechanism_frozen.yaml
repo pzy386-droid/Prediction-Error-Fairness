@@ -1,4 +1,4 @@
-# Frozen clean-state audit (supplement Sec. 4; about 25 minutes with 6 workers)
+# Frozen clean-state audit (extended-version Table 7 and Fig. 6; about 25 minutes with 6 workers)
 seeds: 50
 workers: 6
 partitions: [Children, Gender, VeteranStatus]

@@ -1,7 +1,7 @@
 """Full 72-window trajectories of SFI and comparison policies: the SFI-H pilot and the extended-version suites.
 
 Runs (configs/trajectories.yaml)
-  sfih_pilot  base / GIFF / SFI-H under the paper's additive noise (the paper reports a five-seed pilot)
+  sfih_pilot  base / GIFF / SFI-H under the paper's additive noise (extended-version Table 17)
   grounded    base, GIFF, SFI-X Setting 2 (expanding window, ACI), adapted HCPI, oracle under data-grounded noise
   ext         adds the adapted external candidates (robust, ua_sample, ua_saa) and SFI-X on top of two of them
   ext_stress  the `ext` suite under i.i.d. noise at sigma = .2

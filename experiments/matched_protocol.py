@@ -1,5 +1,5 @@
-"""Direct certificate evaluation in the matched protocol: Table 1 coverage, Fig. 4a/b/d, supplement Fig. 2 and Tables
-2-4, and the extended version's Setting 1 under data-grounded noise.
+"""Direct certificate evaluation in the matched protocol: Fig. 4 and extended-version Tables 9-12
+(Gini and logit grids, three fairness objectives, and Setting 1 under data-grounded noise).
 
 Blocks (configs/matched_protocol.yaml)
   main          Gini, six partitions, fine additive grid plus stress grid (SFI-C, SFI-X, held-out max, edge-calibrated

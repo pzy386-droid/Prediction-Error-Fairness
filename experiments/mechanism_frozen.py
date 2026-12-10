@@ -1,6 +1,6 @@
 """Frozen clean-state mechanism audit: .0579 predicted vs .0577 observed top-two fairness-ranking flips,
-96.9% allocation changes, margin ratio, and supplement Fig. 3 (binned Gaussian-predicted vs observed flips;
-allocation flip rate and median margin ratio).
+96.9% allocation changes, margin ratio (extended-version Table 7), and Fig. 6 (binned Gaussian-predicted vs
+observed flips; allocation flip rate and median margin ratio).
 
 Every window keeps the clean GIFF pre-window state; only its predictions are perturbed (additive Eq. 3 noise).
 Per-household statistics are household-weighted (summed over windows, then divided by the household count).

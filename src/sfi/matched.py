@@ -80,10 +80,10 @@ def _fold_quantile(values: np.ndarray, delta: float) -> float:
 def calibrate(df: pd.DataFrame, delta: float = DELTA, multipliers: Iterable[float] = (0.5, 1.0, 2.0)) -> pd.DataFrame:
     """Add five-fold held-out gates: SFI-X (per cell), SFI-X held-out maximum, edge-calibrated SFI-C, SFI-C, oracle.
 
-    SFI-X        threshold = conformal quantile of E over the other folds of the same cell (Eq. 20)
+    SFI-X        threshold = conformal quantile of E over the other folds of the same cell (Eq. 19)
     SFI-X max    threshold = held-out maximum of E across partitions and windows at each (noise, metric, sigma)
     SFI-C edge   envelope b = held-out (1 - delta) quantile of the window's maximum prediction residual in the same
-                 cell, with the original Lipschitz multiplier (supplement Sec. 4)
+                 cell, with the original Lipschitz multiplier (extended-version App. C.5)
     """
     df = df.reset_index(drop=True).copy()
     df["E"] = df.D_hat - df.D_ref

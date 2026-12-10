@@ -1,4 +1,4 @@
-"""Tests of the SFI margins against the statements they implement (Theorems 1-2, Lipschitz radius, Corollary 1)."""
+"""Tests of the SFI margins against the statements they implement (Theorems 1-2, Lipschitz radius, two-group margin)."""
 import itertools
 import math
 
@@ -37,7 +37,7 @@ def test_gini_lipschitz_bound(seed):
 
 @pytest.mark.parametrize("seed", range(5))
 def test_sfic_radius_is_uniform_over_allocations(seed):
-    """Eq. (17): on the envelope event, |S_t(x) - S_t^ref(x)| <= rho_t for EVERY assignment of the window."""
+    """Eq. (16): on the envelope event, |S_t(x) - S_t^ref(x)| <= rho_t for EVERY assignment of the window."""
     rng = np.random.default_rng(seed)
     n, G, sigma = 5, 2, 0.01
     R_ref = rng.uniform(0.2, 0.8, size=(n, 4))
@@ -68,6 +68,6 @@ def test_synthetic_candidates_are_optimal_on_a_small_instance():
     assert R[np.arange(10), xf].mean() - 4 * fairness(xf, R, grp) == pytest.approx(best_f, abs=1e-7)
 
 
-def test_corollary1_margin():
+def test_static_two_group_margin():
     assert certified_margin(0.0, 160, 0.1) == 0.0
     assert certified_margin(0.01, 160, 0.1) == pytest.approx(4 * 0.01 * math.sqrt(2 * math.log(640 / 0.1)))

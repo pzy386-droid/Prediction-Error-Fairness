@@ -7,8 +7,8 @@ same noisy window and commits x^C only if the gate accepts.
 Gates
   none        always deploy the candidate
   oracle      accept iff the reference advantage D_ref > 0 (offline upper bound; not deployable)
-  sfi_h       SFI-H, Eq. (14)
-  sfi_c       SFI-C with the radius of Eqs. (15)-(17)
+  sfi_h       SFI-H, extended-version App. C.8
+  sfi_c       SFI-C with the radius of Eqs. (14)-(16)
   sfi_x_s1    SFI-X Setting 1: thresholds from the matched protocol (fixed baseline-history states), transferred
   sfi_x_exp   SFI-X Setting 2: split-conformal quantile of the errors of all PAST windows of this trajectory
   sfi_x_slide Setting 2 with the last 24 windows only

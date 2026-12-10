@@ -1,4 +1,4 @@
-"""Regression and correctness tests for the GIFF pipeline (supplement Sec. 9 lists the first two)."""
+"""Regression and correctness tests for the GIFF pipeline; the first two cover the aliasing fix (App. B.1)."""
 import itertools
 
 import numpy as np

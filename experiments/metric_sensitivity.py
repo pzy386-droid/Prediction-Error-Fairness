@@ -1,4 +1,4 @@
-"""Metric sensitivity (supplement Fig. 5): is backfire a peculiarity of Gini?
+"""Metric sensitivity (extended-version Fig. 8): is backfire a peculiarity of Gini?
 
 GIFF optimizes the fairness gain of metric M (negative Gini, negative group-risk variance, maximin, proportional
 fairness) and both policies are scored with the same M on the reference table. Objective scales are incomparable, so

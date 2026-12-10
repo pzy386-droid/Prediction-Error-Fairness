@@ -1,7 +1,7 @@
 """Signed group-fairness functionals S(z) on group mean adverse outcomes z (larger S is fairer).
 
 `gini` follows utils.gini of the GIFF code (pairwise absolute differences over n^2 times the mean). The l1-Lipschitz
-constants are those used by the SFI-C certificate (supplement, "Gini Lipschitz radius" and "Variance and maximin").
+constants are those used by the SFI-C certificate (extended-version App. A.5).
 """
 from __future__ import annotations
 

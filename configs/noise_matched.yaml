@@ -1,5 +1,5 @@
-# Fig. 3 / supplement Table 1 (stress grid), realistic noise (Experiments, "Erosion begins at the model's own error
-# scale"), and stage-wise agreement. BH correction is applied within each grid (the stress grid has 48 tests).
+# Fig. 3 / extended-version Table 5 (stress grid), realistic noise (extended-version Table 6), and stage-wise
+# agreement (Fig. 2b). BH correction is applied within each grid (the stress grid has 48 tests).
 seeds: 50
 workers: 6
 partitions: [Children, DisablingCondition, Ethnicity, Gender, PrimaryRace, VeteranStatus]

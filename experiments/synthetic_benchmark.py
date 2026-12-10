@@ -1,8 +1,8 @@
-"""Non-GIFF synthetic allocation benchmark (Fig. 4c; supplement Sec. 7). RECONSTRUCTED generator, see sfi.synthetic.
+"""Non-GIFF synthetic allocation benchmark (extended-version App. C.9, Table 18); generator in sfi.synthetic.
 
 Each (capacity, noise model, sigma, seed) draws a population and a noise realization; the risk-minimizing baseline and
 the fairness candidate decide on the same noisy table. Gates are applied post hoc for every confidence level:
-  SFI-C   Corollary 1 margin 4b
+  SFI-C   static two-group margin 4b (extended-version App. A.8)
   SFI-X   five-fold held-out conformal margin on E = D_hat - D_ref within each (capacity, model, sigma, delta) cell
   oracle  D_ref >= 0
 Outputs (results/synthetic_benchmark/): raw.csv.gz (instances), gates.csv.gz (instance x delta), summary.csv.

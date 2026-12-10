@@ -1,9 +1,9 @@
 """GIFF homelessness allocation pipeline (Problem Formulation and Eq. 2 of the paper).
 
 Re-implements the per-window cost construction of the GIFF code (fairness_new.py) with the state-aliasing fix of
-supplement Sec. 9 (the group-state vector is copied, never mutated in place). Each window's integer program assigns one
-intervention per household under exact treatment capacities; it is a transportation problem, so we solve it exactly
-with integer min-cost flow (same optimum as the CP-SAT model; only measure-zero ties may be broken differently).
+extended-version App. B.1 (the group-state vector is copied, never mutated in place). Each window's integer program
+assigns one intervention per household under exact treatment capacities; it is a transportation problem, so we solve it
+exactly with integer min-cost flow (same optimum as the CP-SAT model; only measure-zero ties may be broken differently).
 Final allocations are scored with the fixed reference table R^ref, as in utils.get_assignment_probs / utils.gini.
 """
 from __future__ import annotations

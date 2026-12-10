@@ -1,4 +1,4 @@
-"""Fig. 3, supplement Table 1 and Fig. 4, realistic-noise audit, clipping rates, and stage-wise agreement (Fig. 2b).
+"""Fig. 3, extended-version Tables 5-6 and Fig. 5, realistic-noise audit, clipping rates, and stage agreement (Fig. 2b).
 
 For each (partition, sigma, seed), the baseline (beta = 0) and GIFF (beta = .3) decide on the same noisy table over
 all 72 windows, each evolving its own state; both final allocations are scored on R^ref (Eq. 4). Stage agreement

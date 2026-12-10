@@ -1,10 +1,10 @@
-"""Non-GIFF synthetic constrained-allocation benchmark (Experiments; Corollary 1; supplement Sec. 7).
+"""Non-GIFF synthetic constrained-allocation benchmark (extended-version App. C.9; static two-group margin of App. A.8).
 
 RECONSTRUCTION: the original generator was lost with the original code. This module follows every specification the
 paper states (two groups, two treatments, 160 individuals, exact treated capacities of 35/50/65%, a risk-minimizing
 baseline, a fairness candidate with weight 4 on the group gap and no GIFF or temporal incentive, i.i.d. /
-heteroskedastic / 0.6-correlated errors, the 4b margin of Corollary 1, 500 paired seeds) and fixes the unstated details
-below; its numbers are therefore not the submitted ones.
+heteroskedastic / 0.6-correlated errors, the 4b margin of the static two-group bound, 500 paired seeds) and fixes the
+unstated details below; its numbers are therefore not the submitted ones.
 
   reference risk     R[i, 0] ~ Beta with mean .25 (group A) or .55 (group B), concentration 20;
                      R[i, 1] = clip(R[i, 0] - tau_i), tau_i ~ U(0, .7); these constants give a clean risk cost of
@@ -114,5 +114,5 @@ def instance(cap: float, model: str, sigma: float, seed: int) -> Dict[str, float
 
 
 def certified_margin(s_max: float, n: int, delta: float) -> float:
-    """Corollary 1: accept iff D_hat >= 4 b with b = s sqrt(2 log(2 M / delta)) over M = 2n edges."""
+    """Two-group margin (App. A.8): accept iff D_hat >= 4 b, b = s sqrt(2 log(2 M / delta)) over M = 2n edges."""
     return 4 * s_max * math.sqrt(2 * math.log(2 * 2 * n / delta)) if s_max > 0 else 0.0

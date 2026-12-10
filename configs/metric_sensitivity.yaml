@@ -1,4 +1,4 @@
-# Supplement Fig. 5 (about 30 minutes with 6 workers)
+# Extended-version Fig. 8 (about 30 minutes with 6 workers)
 seeds: 50
 workers: 6
 metrics: [gini, variance, maximin, proportional]

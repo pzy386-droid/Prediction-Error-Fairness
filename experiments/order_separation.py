@@ -1,7 +1,7 @@
-"""Fig. 2a / supplement Fig. 1a: bias-deviation order separation in a smooth negative-variance map (Prop. 1).
+"""Fig. 2a: bias-deviation order separation in a smooth negative-variance map (Prop. 1).
 
 Output: results/order_separation/order_separation.csv with mean bias, realization SD, the exact bias, and the fitted
-log-log orders (paper: 2.033 for |bias| and 1.003 for SD). See sfi.mechanism.order_separation for the map.
+log-log orders (theory: 2 for |bias| and 1 for SD). See sfi.mechanism.order_separation for the map.
 """
 from __future__ import annotations
 
