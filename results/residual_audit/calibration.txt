@@ -1,0 +1,1 @@
+intercept=-0.0631 slope=0.8793

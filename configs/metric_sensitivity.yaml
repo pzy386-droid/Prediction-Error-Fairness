@@ -1,0 +1,12 @@
+# Supplement Fig. 5 (about 30 minutes with 6 workers)
+seeds: 50
+workers: 6
+metrics: [gini, variance, maximin, proportional]
+partitions: [Children, Gender, PrimaryRace]
+sigmas: [0.0, 0.05, 0.1, 0.2, 0.4]
+smoke:
+  seeds: 1
+  workers: 2
+  metrics: [variance, proportional]
+  partitions: [Gender]
+  sigmas: [0.1]

@@ -1,0 +1,10 @@
+seeds: 50
+workers: 6
+partition: Children
+sigmas:
+- 0.05
+- 0.1
+- 0.15
+- 0.2
+name: local_repair
+preset: paper

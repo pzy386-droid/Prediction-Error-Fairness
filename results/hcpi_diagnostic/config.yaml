@@ -1,0 +1,8 @@
+spec: combined
+rms: 0.069
+seeds: 10
+partitions:
+- Gender
+- VeteranStatus
+name: hcpi_diagnostic
+preset: paper

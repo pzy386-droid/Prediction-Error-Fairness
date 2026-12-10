@@ -1,0 +1,8 @@
+{
+ "Children": 0.999,
+ "DisablingCondition": 0.999,
+ "Ethnicity": 0.999,
+ "Gender": 1.0,
+ "PrimaryRace": 0.999,
+ "VeteranStatus": 0.999
+}

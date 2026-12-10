@@ -1,0 +1,23 @@
+# Fig. 3 / supplement Table 1 (stress grid), realistic noise (Experiments, "Erosion begins at the model's own error
+# scale"), and stage-wise agreement. BH correction is applied within each grid (the stress grid has 48 tests).
+seeds: 50
+workers: 6
+partitions: [Children, DisablingCondition, Ethnicity, Gender, PrimaryRace, VeteranStatus]
+grids:
+  stress:
+    noise: additive
+    sigmas: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+  realistic:
+    noise: additive
+    sigmas: [0.069, 0.097]
+  heteroskedastic:
+    noise: "nf:bin"   # SD by decile of the reference prediction, fitted to the residual decomposition
+    sigmas: [0.069, 0.097]
+smoke:
+  seeds: 2
+  workers: 2
+  partitions: [Gender]
+  grids:
+    stress: {noise: additive, sigmas: [0.1]}
+    realistic: {noise: additive, sigmas: [0.069]}
+    heteroskedastic: {noise: "nf:bin", sigmas: [0.069]}

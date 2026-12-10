@@ -1,0 +1,5 @@
+# Residual decomposition of the reference predictions on observed outcomes (seconds)
+seed: 20261027
+bootstrap: 1000
+smoke:
+  bootstrap: 20

@@ -1,0 +1,4 @@
+# Table 2: clean trade-off (deterministic, about 1.5 minutes)
+partitions: [Children, DisablingCondition, Ethnicity, Gender, PrimaryRace, VeteranStatus]
+smoke:
+  partitions: [Gender]

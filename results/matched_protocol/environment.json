@@ -1,0 +1,10 @@
+{
+ "python": "3.10.9",
+ "platform": "Windows-10-10.0.26200-SP0",
+ "numpy": "2.2.6",
+ "pandas": "2.3.3",
+ "scipy": "1.15.3",
+ "ortools": "9.15.6755",
+ "commit": "336710a917fb7c95d6c7e14a7ddf82b4e691a02e",
+ "minutes": 44.12
+}

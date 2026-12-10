@@ -1,0 +1,10 @@
+# Frozen clean-state audit (supplement Sec. 4; about 25 minutes with 6 workers)
+seeds: 50
+workers: 6
+partitions: [Children, Gender, VeteranStatus]
+sigmas: [0.01, 0.05, 0.1, 0.2, 0.4]
+smoke:
+  seeds: 1
+  workers: 1
+  partitions: [Gender]
+  sigmas: [0.01]

@@ -1,0 +1,64 @@
+seeds: 50
+workers: 6
+partitions:
+- Children
+- DisablingCondition
+- Ethnicity
+- Gender
+- PrimaryRace
+- VeteranStatus
+thresholds: results/matched_protocol/setting1_thresholds.pkl
+robust_lambda: results/robust_lambda/robust_lambda.json
+run_list:
+- sfih_pilot
+- grounded
+- ext
+- ext_stress
+runs:
+  sfih_pilot:
+    suite: sfih_pilot
+    specs:
+    - additive
+    rms:
+    - 0.0
+    - 0.1
+    - 0.2
+    - 0.3
+    - 0.4
+    - 0.6
+    - 0.8
+  grounded:
+    suite: grounded
+    specs:
+    - iid
+    - treatment
+    - combined
+    rms:
+    - 0.069
+    - 0.1
+    - 0.2
+  ext:
+    suite: ext
+    specs:
+    - iid
+    - combined
+    rms:
+    - 0.069
+    - 0.1
+    seeds: 20
+  ext_stress:
+    suite: ext
+    specs:
+    - iid
+    rms:
+    - 0.2
+    seeds: 20
+  core:
+    suite: core
+    specs:
+    - combined
+    rms:
+    - 0.069
+    seeds: 20
+name: trajectories
+preset: paper

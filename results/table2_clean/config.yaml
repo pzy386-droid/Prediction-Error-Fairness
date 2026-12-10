@@ -1,0 +1,9 @@
+partitions:
+- Children
+- DisablingCondition
+- Ethnicity
+- Gender
+- PrimaryRace
+- VeteranStatus
+name: table2_clean
+preset: paper

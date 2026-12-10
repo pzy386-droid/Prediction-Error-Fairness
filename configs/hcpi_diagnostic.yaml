@@ -1,0 +1,8 @@
+# Single-process diagnostic, combined residual-fitted noise at the estimated scale (about 25 minutes)
+spec: combined
+rms: 0.069
+seeds: 10
+partitions: [Gender, VeteranStatus]
+smoke:
+  seeds: 1
+  partitions: [Gender]

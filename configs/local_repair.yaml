@@ -1,0 +1,9 @@
+# Children local-repair ablation (about 15 minutes with 6 workers)
+seeds: 50
+workers: 6
+partition: Children
+sigmas: [0.05, 0.1, 0.15, 0.2]
+smoke:
+  seeds: 1
+  workers: 1
+  sigmas: [0.1]

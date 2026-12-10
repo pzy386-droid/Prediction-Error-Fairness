@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below and the data sources listed in data/README.md."
+title: "When Fairness Interventions Backfire: code"
+authors:
+  - family-names: "Peng"
+    given-names: "Ziyang"
+    affiliation: "South China University of Technology"
+  - family-names: "Zhou"
+    given-names: "Zihan"
+    affiliation: "Peking University"
+  - family-names: "Hu"
+    given-names: "Haojun"
+    affiliation: "South China University of Technology"
+  - family-names: "Chen"
+    given-names: "Baixiu"
+    affiliation: "Shanghai International Studies University"
+license: MIT
+repository-code: "https://github.com/pzy386-droid/Prediction-Error-Fairness"
+preferred-citation:
+  type: conference-paper
+  title: "When Fairness Interventions Backfire: A Reliability Theory for Post-Hoc Fair Allocation under Prediction Error"
+  authors:
+    - family-names: "Peng"
+      given-names: "Ziyang"
+    - family-names: "Zhou"
+      given-names: "Zihan"
+    - family-names: "Hu"
+      given-names: "Haojun"
+    - family-names: "Chen"
+      given-names: "Baixiu"
+  collection-title: "Proceedings of the 41st AAAI Conference on Artificial Intelligence"
+  year: 2027

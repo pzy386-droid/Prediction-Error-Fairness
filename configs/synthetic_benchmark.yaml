@@ -1,0 +1,13 @@
+# Synthetic two-group, two-treatment benchmark (reconstructed generator; 45,000 instances)
+seeds: 500
+workers: 6
+capacities: [0.35, 0.5, 0.65]
+models: [iid, het, corr]
+sigmas: [0.0, 0.005, 0.01, 0.02, 0.04, 0.08, 0.12, 0.16, 0.20, 0.24]
+deltas: [0.05, 0.1, 0.2]
+smoke:
+  seeds: 10
+  workers: 2
+  capacities: [0.5]
+  models: [iid]
+  sigmas: [0.01, 0.2]
