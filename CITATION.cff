@@ -18,7 +18,7 @@ license: MIT
 repository-code: "https://github.com/pzy386-droid/Prediction-Error-Fairness"
 preferred-citation:
   type: conference-paper
-  title: "When Fairness Interventions Backfire: A Reliability Theory for Post-Hoc Fair Allocation under Prediction Error"
+  title: "When Fairness Interventions Backfire: A Reliability Theory for Post-Hoc Fair Allocation Under Prediction Error"
   authors:
     - family-names: "Peng"
       given-names: "Ziyang"

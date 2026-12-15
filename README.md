@@ -1,6 +1,6 @@
 <h1 align="center">When Fairness Interventions Backfire</h1>
 
-<p align="center"><b>A Reliability Theory for Post-Hoc Fair Allocation under Prediction Error</b></p>
+<p align="center"><b>A Reliability Theory for Post-Hoc Fair Allocation Under Prediction Error</b></p>
 
 <p align="center">
   <b>Ziyang Peng</b><sup>1</sup> · <b>Zihan Zhou</b><sup>2</sup> · <b>Haojun Hu</b><sup>1</sup> · <b>Baixiu Chen</b><sup>3</sup><br>
@@ -223,7 +223,7 @@ If you use this code or build on the paper, please cite:
 
 ```bibtex
 @inproceedings{peng2027fairness,
-  title     = {When Fairness Interventions Backfire: A Reliability Theory for Post-Hoc Fair Allocation under Prediction Error},
+  title     = {When Fairness Interventions Backfire: A Reliability Theory for Post-Hoc Fair Allocation Under Prediction Error},
   author    = {Peng, Ziyang and Zhou, Zihan and Hu, Haojun and Chen, Baixiu},
   booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence},
   year      = {2027}

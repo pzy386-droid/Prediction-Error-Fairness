@@ -1,6 +1,6 @@
 """Selective Fairness Intervention (SFI): reliability of post-hoc fair allocation under prediction error.
 
-Code for "When Fairness Interventions Backfire: A Reliability Theory for Post-Hoc Fair Allocation under Prediction
+Code for "When Fairness Interventions Backfire: A Reliability Theory for Post-Hoc Fair Allocation Under Prediction
 Error". See README.md for the map from paper results to experiments.
 """
 from .data import PARTITIONS, TREATMENTS, load_data
